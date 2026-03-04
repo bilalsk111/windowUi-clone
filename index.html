@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows 11 Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="desktop" id="desktop">
+        
+        <div class="start-menu" id="startmenu">
+            <div class="search-box">
+                <i class="ri-search-line"></i>
+                <input type="text" placeholder="Search for apps, settings, and documents">
+            </div>
+            
+            <div class="pinned-apps">
+                <h4>Pinned <button class="small-btn">All apps ></button></h4>
+                <div class="app-grid">
+                    <div class="app-item"><div class="icon-box bg-blue"><i class="ri-file-word-fill"></i></div><span>Word</span></div>
+                    <div class="app-item"><div class="icon-box bg-green"><i class="ri-file-excel-fill"></i></div><span>Excel</span></div>
+                    <div class="app-item"><div class="icon-box bg-orange"><i class="ri-slideshow-fill"></i></div><span>PowerPoint</span></div>
+                    <div class="app-item"><div class="icon-box bg-blue-dark"><i class="ri-edge-fill"></i></div><span>Edge</span></div>
+                    <div class="app-item"><div class="icon-box bg-black"><i class="ri-terminal-box-fill"></i></div><span>Terminal</span></div>
+                    <div class="app-item"><div class="icon-box bg-red"><i class="ri-store-2-fill"></i></div><span>Store</span></div>
+                </div>
+            </div>
+
+            <div class="user-profile">
+                <div class="user-info">
+                    <div class="avatar">👤</div>
+                    <span>User Name</span>
+                </div>
+                <i class="ri-shut-down-line power-btn"></i>
+            </div>
+        </div>
+
+        <div class="taskbar">
+            <div class="left-widget">
+                <i class="ri-cloud-windy-line"></i> <span>24°C</span>
+            </div>
+            
+            <div class="center-icons">
+                <div class="icon start-btn" id="startbtn" onclick="toggleStartMenu()">
+                    <i class="ri-windows-fill"></i>
+                </div>
+                <div class="icon"><i class="ri-search-line"></i></div>
+                <div class="icon"><i class="ri-layout-grid-fill"></i></div>
+                <div class="icon"><i class="ri-chrome-fill"></i></div>
+                <div class="icon"><i class="ri-folder-3-fill"></i></div>
+            </div>
+
+            <div class="right-widget">
+                <i class="ri-wifi-fill"></i>
+                <i class="ri-volume-up-fill"></i>
+                <div class="time" id="clock">12:00 PM</div>
+            </div>
+        </div>
+
+        <div class="context-menu" id="contextmenu">
+            <div class="menu-item"><i class="ri-layout-masonry-line"></i> View</div>
+            <div class="menu-item"><i class="ri-sort-asc"></i> Sort by</div>
+            <div class="menu-item" onclick="location.reload()"><i class="ri-refresh-line"></i> Refresh</div>
+            <hr>
+            <div class="menu-item"><i class="ri-add-circle-line"></i> New</div>
+            <hr>
+            <div class="menu-item"><i class="ri-computer-line"></i> Display settings</div>
+            <div class="menu-item"><i class="ri-brush-line"></i> Personalize</div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
